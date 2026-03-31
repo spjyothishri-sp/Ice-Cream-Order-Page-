@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ice Cream Order Page</title>
+    <style>
+        body {
+            background-image: url("C:/Users/jo/Downloads/pinkBG.jpg");
+            background-repeat: no-repeat;
+            background-size: 100%;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.85);
+            width: 400px;
+            margin: 80px auto;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center; 
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+        .radio-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 10px 0;
+        }
+
+        .radio-group input {
+            width: auto;
+        }
+
+        button {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+         }
+         button:hover {
+            background-color: #e6004c;
+         }
+        
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🍦 Ice Cream Order 🍨</h1>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br>
+
+        <label>Choose Flavor:</label><br>
+        <select>
+            <option value="">--Select Flavor--</option>
+            <option>Vanilla</option>
+            <option>Chocolate</option>
+            <option>Strawberry</option>
+            <option>Butterscotch</option>
+        </select><br>
+
+        <label>Quantity:</label><br>
+        <input type="number" min="1" max="10"><br>
+
+        <label>Select Size:</label><br>
+        <select>
+            <option value="">--Select Size--</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+        </select><br>
+
+        <label>Payment Method:</label><br>
+        <div class="radio-group">
+            <label><input type="radio" name="payment"> Cash</label>
+            <label><input type="radio" name="payment"> UPI</label>
+            <label><input type="radio" name="payment"> Card</label>
+        </div>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+</body>
+</html>
